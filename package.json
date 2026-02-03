@@ -1,0 +1,26 @@
+{
+  "name": "polymarket-bot",
+  "version": "1.0.0",
+  "description": "This project scans Kalshi markets for \"miracle\" setups (very low YES bids => very high NO prices), then prints candidates. Start in the demo environment.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/St8Return/Polymarket-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/St8Return/Polymarket-bot/issues"
+  },
+  "homepage": "https://github.com/St8Return/Polymarket-bot#readme",
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
